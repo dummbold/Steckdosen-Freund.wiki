@@ -58,7 +58,7 @@ Das System besteht aus zwei Boxen:
 
 einem Aussengehäuse mit drei Steckdosen ...
 
-<img width="3167" height="1933" alt="Aussendose-1" src="https://github.com/user-attachments/assets/066e9b24-b642-4033-b557-cea3cff58b3a" />
+![Mittel (Aussendose-1)](https://github.com/user-attachments/assets/f74b9459-40e3-4e26-8a42-0b14eed815be)
 
 sowie einem Innengehäuse mit der Schaltung und der Elektronik.
 
