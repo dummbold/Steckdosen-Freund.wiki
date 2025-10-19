@@ -52,9 +52,9 @@ Und nicht nur das: das Programm kann auch für jeden Zustand ganze Lichtanimatio
 
 Aber diese Lösung kann natürlich nicht dauerhaft sein. Eine finale Lösung musste her. Und da ich in dem Zusammenhang gleich mehrere Steckdosen anbringen wollte reifte die Idee des **Steckdosen•Freundes**.
 
-# Was ist der **Steckdosen•Freund**?
+# Woraus besteht der **Steckdosen•Freund**?
 
-Das System besteht aus zwei Boxen:
+Das System besteht im Wesentlichen aus zwei Boxen:
 
 einem Aussengehäuse mit drei Steckdosen ...
 
