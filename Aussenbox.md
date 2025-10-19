@@ -7,7 +7,7 @@ Wichtig ist hier: es ist keine Steckdosenleiste, sondern es sind drei einzelne D
 
 ![Mittel (Aussendose-2)](https://github.com/user-attachments/assets/e10b7e56-7dec-4d82-8e2b-bad67171af96)
 
-Noch etwas? Achja ... eigentlich ist sie blau, aber ich habe sie grün lackiert, weil die Wand auch grün ist. Nur falls es jemanden interessiert.
+Noch etwas? Achja ... eigentlich ist sie grau und die Dosen sind blau, aber ich habe sie grün lackiert, weil die Wand auch grün ist. Nur falls es jemanden interessiert.
 
 ***
 
