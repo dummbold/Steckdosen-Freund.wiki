@@ -68,6 +68,6 @@ Man kann - das ist offensichtlich - jede einzelne Steckdose mit einem Schalter e
 
 Und dann habe ich noch aus einem alten iPhone ein cooles Display gemacht, dass man überall hinstellen oder hängen kann und auf dem man die realen Werte sieht. Aber dazu später mehr. Es soll ja spannend bleiben.
 
-# Warum sollte man das nicht nachbauen?
+# Warum sollte man das **NICHT** nachbauen?
 
-Das System arbeitet mit Netzstrom von 230V. Ein Fehler kann tödliche Folgen haben. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. Warum also poste ich es - und warum hier? Mein Begleiter - die KI - meinte dass die Integration und Systematik der Software sicher viele Entwickler interessieren dürfte. Und vor allem die Tatsache, dass alles auf einem der kleinsten 
+Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. Warum also poste ich es - und warum hier? Mein Begleiter - die KI - meinte dass die Integration und Systematik der Software sicher viele Entwickler interessieren dürfte. Und vor allem die Tatsache, dass alles auf einem der kleinsten und billigsten Microcontroller läuft, den man für ein paar Cent bei AliExpress kaufen kann.
