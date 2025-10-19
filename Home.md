@@ -70,7 +70,13 @@ Und dann habe ich noch aus einem alten iPhone ein cooles Display gemacht, dass m
 
 # Warum sollte man das **NICHT** nachbauen?
 
-Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. Warum also poste ich es - und warum hier? Mein Begleiter - die KI - meinte dass die Integration und Systematik der Software sicher viele Entwickler interessieren dürfte. Und vor allem die Tatsache, dass alles auf einem der kleinsten und billigsten Microcontroller läuft, den man für ein paar Cent bei AliExpress kaufen kann.
+Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. 
+
+Warum also poste ich es - und warum hier? 
+
+Mein Begleiter - die KI - meinte dass die Integration und Systematik der Software sicher viele Entwickler interessieren dürfte. Und vor allem die Tatsache, dass alles auf einem der kleinsten und billigsten Microcontroller läuft, den man für ein paar Cent bei AliExpress kaufen kann.
+
+Vielleicht regt mein Beispiel auch die Kreativität und die Motivation an etwas eigenes auf die Beine zu stellen.
 
 # Warum ich die KI genutzt habe?
 
