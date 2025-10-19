@@ -37,3 +37,13 @@ Se stai leggendo questo testo in italiano (o in un'altra lingua), ti consigliamo
 Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua esperienza nel forum di discussione. Il tuo feedback è molto apprezzato!
 
 ***
+
+# Was ist der **Steckdosen•Freund**?
+
+Ich brauche im Aussenbereich meines Hauses ein paar Steckdosen. Das ist ja nun nichts wirklich spektakuläres. Kabel legen - Dose dran - fertig. Aber manchmal ist es nicht so einfach ...
+
+Wenn es mehrere Tage stark regnet kann es passieren dass der Grundwasserspiegel ansteigt oder auch das Wasser im oberen Erdboden so drückt dass wir Wasser im Keller haben. Um das zu vermeiden haben wir eine Ringdrainage um das Haus gelegt mit einem Schacht. In diesem Schacht befindet sich eine automatische Pumpe. Steigt das Wasser zu hoch springt die Pumpe an und pumpt das Wasser weg - Gefahr gebannt.
+
+Das ging zwanzig Jahre gut, bis wir letztes Jahr an Weihnachten Wasser im Keller hatten - nach mehreren trockenen Jahren und viel Regen im November und Dezember. Was war passiert? Die alte Pumpe war ausgefallen. Aber wie soll man das erkennen. Man hört sie nicht und sieht sie nicht im Schacht.
+
+Ich kaufte eine neue Pumpe und legte das Kabel als Übergangslösung durch die Dichtung eines Fensters in mein Büro. Dort schloß ich sie an eine Shelly Plus Plug S an. Die smarte Dose meldet über Homeassistant wenn die Pumpe anspringt. Aber nicht nur das. Ich erstellte mit JavaScript ein Programm, dass der Dose einen dritten Zustand beibringt: neben AN und AUS gibt es jetzt auch STANDBY. Dieser Zustand tritt ein, wenn ein Verbraucher unter 5 Watt Strom verbraucht. Und genau das ist bei meiner Pumpe der Fall wenn sie nicht pumpt. Ich sehe also genau am Licht in welchem Zustand die Pumpe ist.
