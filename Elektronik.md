@@ -38,7 +38,7 @@ Das wirklich Interessante sind hier die LEDs.
 
 # Die LEDs WS2812D/APA-106
 
-Jetzt wird es technisch sehr interessant! Der kleine ESP hat nur vier freie GPIOs und einen analogen Eingang. Auf der hier zu sehenden Oberseite befinden sich nur zwei GPIOs. Wie kann man damit drei LEDs steuern? Hier kommen die WS2812D (Original) oder APA-106 (Nachbau) ins Spiel.
+Jetzt wird es technisch sehr interessant! Der kleine ESP hat nur fünf freie GPIOs und einen analogen Eingang. Auf der hier zu sehenden Oberseite befinden sich nur zwei GPIOs. Wie kann man damit drei LEDs steuern? Hier kommen die WS2812D (Original) oder APA-106 (Nachbau) ins Spiel.
 
 ![Mittel ( led)](https://github.com/user-attachments/assets/4cbe4a66-7954-4131-a50a-bfdc9c017ac4)
 
