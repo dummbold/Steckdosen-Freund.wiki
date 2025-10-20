@@ -68,7 +68,7 @@ Das mittlere Segment ist die Stromversorgung. Jede Seite bekommt ihre eigene Str
 
 Im oberen und im unteren Segment können zwei Geräte bidirektional angeschlossen werden - die Pfeile zeigen das deutlich (hoffentlich). Die beiden obersten Pins heißen TXI (TX-IN) und TXO (TX-OUT). Wird TXI (3,3V) auf LOW gezogen, dann passiert das auch bei TXO (5V). Die beiden Pins darunter (RX) sind anders herum. Hier ist I auf der 5V Seite. Wird also RXI (5V) auf LOW gezogen, dann passiert das auch bei RXO (3,3V).
 
-Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Es ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Ports - die LEDs senden ja nichts zurück ...). Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-In der ersten LED an TXO. Strom dran - und das war's.
+Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Es ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Ports - die LEDs senden ja nichts zurück ...). Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-IN der ersten LED an TXO. Strom dran - und das war's.
 
-Es kann so einfach sein.
+Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir den 5V-Stromkreis quasi kostenfrei dazubekommen. Es kann so einfach sein - wenn man weiß wie es geht ...
 
