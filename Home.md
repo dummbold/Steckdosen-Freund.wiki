@@ -91,8 +91,8 @@ Ich habe in diesem Projekt keine einzige Codezeile selbst geschrieben. Das ist e
 ***
 
 # Quick Links
-- [[Aussenbox]] — was steckt drin
-- [[Innenbox]] — Aufbau, Zusammenspiel der Komponenten
-- [[Elektronik]] — Aufbau und Funktionen
-- [[Software]] — Programmierung
-- [[Display]] — Neues Leben für ein iPhone 4
+- [[1. Kapitel: Aussenbox]] — was steckt drin
+- [[2. Kapitel: Innenbox]] — Aufbau, Zusammenspiel der Komponenten
+- [[3. Kapitel: Elektronik]] — Aufbau und Funktionen
+- [[4. Kapitel: Software]] — Programmierung
+- [[5. Kapitel: Display]] — Neues Leben für ein iPhone 4
