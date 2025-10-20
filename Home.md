@@ -83,7 +83,7 @@ Insgesamt beschäftigt sich diese Dokumentation mit folgenden Komponenten:
 
 # Warum sollte man das **NICHT** nachbauen?
 
-Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. 
+Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und das Ergebnis geprüft hat!
 
 Warum also poste ich es - und warum hier? 
 
