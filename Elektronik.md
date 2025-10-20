@@ -38,13 +38,13 @@ Das wirklich Interessante sind hier die LEDs.
 
 # Die LEDs WS2812D/APA-106
 
-Jetzt wird es technisch sehr interessant! Der kleine ESP hat nur fünf freie GPIOs und einen analogen Eingang. Auf der hier zu sehenden Oberseite befinden sich nur zwei GPIOs. Wie kann man damit drei LEDs steuern? Hier kommen die WS2812D (Original) oder APA-106 (Nachbau) ins Spiel.
+Der kleine ESP hat nur fünf freie GPIOs und einen analogen Eingang. Auf der hier zu sehenden Oberseite befinden sich nur zwei GPIOs. Wie kann man damit drei LEDs steuern? Hier kommen die WS2812D (Original) oder APA-106 (Nachbau) ins Spiel.
 
 ![Mittel ( led)](https://github.com/user-attachments/assets/4cbe4a66-7954-4131-a50a-bfdc9c017ac4)
 
 Ihre Funktion einfach erklärt:
 
-Zunächst benötigen Sie eine Stromversorgung von 5V (die mittleren Beinchen). Die äusseren Beinchen sind DATA-IN und DATA-OUT. Die erste LED wird mit DATA-IN an eine GPIO angeschlossen. DATA-OUT wird dann an DATA-IN von LED 2 angeschlossen und so fort (siehe das gelbe Kabel im Bild). So kann man theoretisch unbegrenzt viele LEDs miteinander verbinden. In der Programmierung gibt man an wieviele LEDs in einer Kette hängen. Das Programm schickt dann eine entsprechende Menge an "Datenpaketen" los. Davon nimmt sich LED 1 das erste Paket und führt es aus. Die anderen schickt sie weiter. Nun ist das Datenpaket 2 das erste Paket in der Reihe - die LED 2 nimmt sich dieses Paket und schickt die anderen weiter usw. usw.
+Zunächst benötigen Sie eine Stromversorgung von 5V (die mittleren Beinchen - ACHTUNG: das lange Beinchen ist GND!). Die äusseren Beinchen sind DATA-IN und DATA-OUT. Die erste LED wird mit DATA-IN an eine GPIO angeschlossen. DATA-OUT wird dann an DATA-IN von LED 2 angeschlossen und so fort (siehe das gelbe Kabel im Bild). So kann man theoretisch unbegrenzt viele LEDs miteinander verbinden. In der Programmierung gibt man an wieviele LEDs in einer Kette hängen. Das Programm schickt dann eine entsprechende Menge an "Datenpaketen" los. Davon nimmt sich LED 1 das erste Paket und führt es aus. Die anderen schickt sie weiter. Nun ist das Datenpaket 2 das erste Paket in der Reihe - die LED 2 nimmt sich dieses Paket, führt die Anweisungen aus und schickt die anderen weiter usw. usw.
 
 ![APA-106](https://github.com/user-attachments/assets/6dcaff90-7d59-42aa-b9d3-a8ad8793ffc3)
 
@@ -52,7 +52,7 @@ Diese LEDs werden oft in LED-Bändern eingesetzt, man kann sie aber auch als ein
 
 Das dumme an der Sache: auch die Steuerspannung muss 5V betragen. 
 
-Wie soll man das realisieren wenn der ESP nur 3,3V Spannung auf den GPIO legt ...
+Wie soll man das realisieren wenn der ESP nur 3,3V Spannung auf den GPIO bei HIGH legt ...
 
 Hier kommt ein schönes Bauteil ins Spiel, dass in keiner IoT-Werkstatt fehlen darf:
 
@@ -68,8 +68,20 @@ Das mittlere Segment ist die Stromversorgung. Jede Seite bekommt ihre eigene Str
 
 Im oberen und im unteren Segment können zwei Geräte bidirektional angeschlossen werden - die Pfeile zeigen das deutlich (hoffentlich). Die beiden obersten Pins heißen TXI (TX-IN) und TXO (TX-OUT). Wird TXI (3,3V) auf LOW gezogen, dann passiert das auch bei TXO (5V). Die beiden Pins darunter (RX) sind anders herum. Hier ist I auf der 5V Seite. Wird also RXI (5V) auf LOW gezogen, dann passiert das auch bei RXO (3,3V).
 
-Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Es ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Ports - die LEDs senden ja nichts zurück ...). Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-IN der ersten LED an TXO. Strom dran - und das war's.
+Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Der LLC ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Kanäle - die LEDs senden ja nichts zurück ...). Bei den paar Cent die so ein Board aber kostet ist das verschmerzbar. Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-IN der ersten LED an TXO. Strom dran - und das war's.
 
-Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir den 5V-Stromkreis quasi kostenfrei dazubekommen. Es kann so einfach sein - wenn man weiß wie es geht. Aber jetzt zum Wichtigsten Bauteil:
+Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir den 5V-Stromkreis quasi kostenfrei dazubekommen. Es kann so einfach sein - wenn man weiß wie es geht. Aber jetzt zum wichtigsten Bauteil:
 
 # Der ESP-02S
+
+Einer der kleinsten Microcontroller den man kaufen kann ist der ESP-02S. Soweit ich recherchieren konnte hat ursprünglich Tuya diese Chip entwickeln lassen. Er steckt in vielen älteren smarten Tuya Lampen, Steckdosen, Bewegungsmeldern usw. Dann hat aber Tuya den Lieferanten gewechselt und setzt seitdem Beken-Chips ein.
+
+![ esp](https://github.com/user-attachments/assets/544552b3-a8a0-4ce0-865e-177711432550)
+
+Der ESP-02S ist seitdem für wenig Geld frei erhältlich und er hat - im Gegensatz zu dem Tuya-Modell jetzt 1MB Speicher. Damit kann man richtig was anfangen! Man kann Tasmota flashen oder ihn mit Arduino programmieren. Er eignet sich hervorragend für Sensoren oder den Modellbau.
+
+<img width="499" height="277" alt="ESP-02S" src="https://github.com/user-attachments/assets/ae303f21-7747-4730-bd04-8ff95232d0b3" />
+
+Nachteile: 
+
+- er hat nur 5 GPIOs und einen analogen Eingang (AD).
