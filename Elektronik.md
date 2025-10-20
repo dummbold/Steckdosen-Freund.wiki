@@ -20,8 +20,12 @@ Ausserdem mag dem aufmerksame Betrachter meine Steckergarage aufgefallen sein. D
 
 Die rote Platine unter dem Stromstecker ist ein Logic-Level-Converter. Auch dazu später mehr.
 
-Ganz unten sieht man die Verdrahtung der LEDs auf der Vorderseite der Platine.
+Ganz unten sieht man die Verdrahtung der LEDs auf der Vorderseite der Platine. Und das ist sie:
 
 ![Mittel (Platine-vorne)](https://github.com/user-attachments/assets/3b70c747-2c36-46cd-893e-b67b628ea2b1)
 
-Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen
+Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen. Das interessante sind hier die LEDs.
+
+# Die LEDs WS2812D/APA-106
+
+Jetzt wird es technisch sehr interessant! Der kleine ESP hat nur vier freie GPIOs und einen analogen Eingang.
