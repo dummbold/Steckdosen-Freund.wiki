@@ -44,7 +44,7 @@ Jetzt wird es technisch sehr interessant! Der kleine ESP hat nur vier freie GPIO
 
 Ihre Funktion einfach erklärt:
 
-Zunächst benötigen Sie eine Stromversorgung von 5V (die mittleren Beinchen). Die äusseren Beinchen sind DATA-IN und DATA-OUT. Die erste LED wird mit DATA-IN an eine GPIO angeschlossen. DATA-OUT wird dann an DATA-IN von LED 2 angeschlossen und so fort. So kann man theoretisch unbegrenzt viele LEDs miteinander verbinden. In der Programmierung gibt man an wieviele LEDs in einer Kette hängen. Das Programm schickt dann eine entsprechende Menge an "Datenpaketen" los. Davon nimmt sich LED 1 das erste Paket und führt es aus. Die anderen schickt sie weiter. Nun ist das Datenpaket 2 das erste Paket in der Reihe - die LED 2 nimmt sich dieses Paket und schickt die anderen weiter usw. usw.
+Zunächst benötigen Sie eine Stromversorgung von 5V (die mittleren Beinchen). Die äusseren Beinchen sind DATA-IN und DATA-OUT. Die erste LED wird mit DATA-IN an eine GPIO angeschlossen. DATA-OUT wird dann an DATA-IN von LED 2 angeschlossen und so fort (siehe das gelbe Kabel im Bild). So kann man theoretisch unbegrenzt viele LEDs miteinander verbinden. In der Programmierung gibt man an wieviele LEDs in einer Kette hängen. Das Programm schickt dann eine entsprechende Menge an "Datenpaketen" los. Davon nimmt sich LED 1 das erste Paket und führt es aus. Die anderen schickt sie weiter. Nun ist das Datenpaket 2 das erste Paket in der Reihe - die LED 2 nimmt sich dieses Paket und schickt die anderen weiter usw. usw.
 
 ![APA-106](https://github.com/user-attachments/assets/6dcaff90-7d59-42aa-b9d3-a8ad8793ffc3)
 
