@@ -70,11 +70,11 @@ Und dann habe ich noch aus einem alten iPhone ein cooles Display gemacht, dass m
 
 Insgesamt beschäftigt sich diese Dokumentation mit folgenden Komponenten:
 
-- Shelly PM Mini Gen3
-- Buck Spannungswandler
-- ESP-02S
-- Logic-Level-Converter
-- LEDs WD2812 bzw. APA-106
+> - Shelly PM Mini Gen3
+> - Buck Spannungswandler
+> - ESP-02S
+> - Logic-Level-Converter
+> - LEDs WS2812D bzw. APA-106
 
 # Warum sollte man das **NICHT** nachbauen?
 
