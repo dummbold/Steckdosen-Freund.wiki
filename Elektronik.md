@@ -26,6 +26,8 @@ Die rote Platine unter dem Stromstecker ist ein Logic-Level-Converter. Auch dazu
 
 Ganz unten sieht man die Verdrahtung der LEDs auf der Vorderseite der Platine. Und das ist sie:
 
+# Die Vorderseite der Platine
+
 ![Mittel (Platine-vorne)](https://github.com/user-attachments/assets/3b70c747-2c36-46cd-893e-b67b628ea2b1)
 
 Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen. Das wirklich interessante sind hier die LEDs.
