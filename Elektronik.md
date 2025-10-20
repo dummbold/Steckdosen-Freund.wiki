@@ -78,14 +78,20 @@ Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir 
 
 # Der ESP-02S
 
-Einer der kleinsten Microcontroller den man kaufen kann ist der ESP-02S. Soweit ich recherchieren konnte hat ursprünglich Tuya diese Chip entwickeln lassen. Er steckt in vielen älteren smarten Tuya Lampen, Steckdosen, Bewegungsmeldern usw. Dann hat aber Tuya den Lieferanten gewechselt und setzt seitdem Beken-Chips ein.
+Einer der kleinsten Microcontroller den man kaufen kann ist der ESP-02S. Soweit ich recherchieren konnte hat ursprünglich Tuya diese Chip entwickeln lassen (TYWE2S). Er steckt in vielen älteren smarten Tuya Lampen, Steckdosen, Bewegungsmeldern usw. Dann hat aber Tuya den Lieferanten gewechselt und setzt seitdem Beken-Chips ein.
 
 ![ esp](https://github.com/user-attachments/assets/544552b3-a8a0-4ce0-865e-177711432550)
 
-Der ESP-02S ist seitdem für wenig Geld frei erhältlich und er hat - im Gegensatz zu dem Tuya-Modell jetzt 1MB Speicher. Damit kann man richtig was anfangen! Man kann Tasmota flashen oder ihn mit Arduino programmieren. Er eignet sich hervorragend für Sensoren oder den Modellbau.
+Der ESP-02S ist seitdem für wenig Geld frei erhältlich und er hat - im Gegensatz zu dem Tuya-Modell jetzt 1MB Speicher. Damit kann man richtig was anfangen! Man kann Tasmota flashen oder ihn mit Arduino programmieren. Er eignet sich hervorragend für Sensoren oder den Modellbau. Und man kann Tuya-Geräte öffnen, den baugleichen Beken-Chip gegen den ESP ersetzen, mit Tasmota flashen ... und damit seine smarten Geräte aus den Klauen des roten Drachen befreien.
 
 <img width="499" height="277" alt="ESP-02S" src="https://github.com/user-attachments/assets/ae303f21-7747-4730-bd04-8ff95232d0b3" />
 
 Nachteile: 
 
 - er hat nur 5 GPIOs und einen analogen Eingang (AD).
+- er ist für die Durchsteckmontage gedacht und lässt sich schlecht auf ein Board montieren
+
+Der erste Nachteil liegt im Auge des Betrachters - wenn man nicht viele GPIOs benötigt - z.B. weil man einen analogen Sensor auslesen oder eine LED ansteuern will - ist er ideal geeignet.
+
+Für den zweiten Nachteil gibt es [HIER](https://www.ebay.de/itm/166160863000?itmmeta=01K80PRJTT0HAX9AYQCAYVEDGP&hash=item26aff58f18:g:RwkAAOSwqGZkg1SZ) Abhilfe!
+
