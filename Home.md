@@ -46,7 +46,11 @@ Wenn es mehrere Tage stark regnet kann es passieren dass der Grundwasserspiegel 
 
 Das ging zwanzig Jahre gut, bis wir letztes Jahr an Weihnachten Wasser im Keller hatten - nach mehreren trockenen Jahren und viel Regen im November und Dezember. Was war passiert? Die alte Pumpe war ausgefallen. Aber wie soll man das erkennen. Man hört sie nicht und sieht sie nicht im Schacht.
 
-Ich kaufte eine neue Pumpe und legte das Kabel als Übergangslösung durch die Dichtung eines Fensters in mein Büro. Dort schloß ich sie an eine Shelly Plus Plug S an. Die smarte Dose meldet über Homeassistant wenn die Pumpe anspringt. Aber nicht nur das. Ich erstellte mit JavaScript ein Programm, dass der Dose einen dritten Zustand beibringt: neben AN und AUS gibt es jetzt auch STANDBY. Dieser Zustand tritt ein, wenn ein Verbraucher unter 5 Watt Strom verbraucht. Und genau das ist bei meiner Pumpe der Fall wenn sie nicht pumpt. Ich sehe also genau am Licht in welchem Zustand die Pumpe ist.
+Ich kaufte eine neue Pumpe und legte das Kabel als Übergangslösung durch die Dichtung eines Fensters in mein Büro. Dort schloß ich sie an eine Shelly Plus Plug S an. 
+
+![Mittel (Objekt)](https://github.com/user-attachments/assets/a0338c7c-23c3-419e-9ccc-8137129ddb6e)
+
+Die smarte Dose meldet über Homeassistant wenn die Pumpe anspringt. Aber nicht nur das. Ich erstellte mit JavaScript ein Programm, dass der Dose einen dritten Zustand beibringt: neben AN und AUS gibt es jetzt auch STANDBY. Dieser Zustand tritt ein, wenn ein Verbraucher unter 5 Watt Strom verbraucht. Und genau das ist bei meiner Pumpe der Fall wenn sie nicht pumpt. Ich sehe also genau am LED-Kranz der Dose in welchem Zustand die Pumpe ist.
 
 Und nicht nur das: das Programm kann auch für jeden Zustand ganze Lichtanimationen spielen. Man kann es auf der Seite der [Shelly Community](https://community.shelly.cloud/topic/2026-shelly-plus-plug-s-power-controlled-led-light-ring-1st-chatgpt-experience/) lesen und herunterladen.
 
