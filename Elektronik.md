@@ -30,7 +30,11 @@ Ganz unten sieht man die Verdrahtung der LEDs auf der Vorderseite der Platine. U
 
 ![Mittel (Platine-vorne)](https://github.com/user-attachments/assets/3b70c747-2c36-46cd-893e-b67b628ea2b1)
 
-Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen. Das wirklich interessante sind hier die LEDs.
+Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen. 
+
+(P.S.: nicht so genau hinschauen. Ich hatte beim Verdrahten einen Fehler gemacht, ihn korrigiert, aber vergessen dann ein Foto zu machen. Jetzt baue ich das Ding aber nicht mehr auseinander. Es soll ja eh nicht nachgebaut werden ...)
+
+Das wirklich Interessante sind hier die LEDs.
 
 # Die LEDs WS2812D/APA-106
 
