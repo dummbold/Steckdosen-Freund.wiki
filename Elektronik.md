@@ -12,4 +12,16 @@ An der Innenseite des Deckels sitzt über den Schaltern das Board mit der eigent
 
 ![Mittel (Platine-hinten)](https://github.com/user-attachments/assets/3c58aad7-ae32-4c1f-a614-cb41e3b18db6)
 
-Links oben ist ein zweipoliger JST-Stecker. Hier kommen die 5V vom Netzteil an. Rechts daneben der Buck-Konverter, der sie auf 3,3V transformiert. Ganz rechts der Microcontroller.
+Links oben ist ein zweipoliger JST-Stecker. Hier kommen die 5V vom Netzteil an. Rechts daneben der Buck-Konverter, der sie auf 3,3V transformiert. Ganz rechts der Microcontroller. Ich habe seine GPIOs zu einer Reihe von Steckern gelegt die ich davor angebracht habe. So kann man den Programmieradapter leichter an- und abstecken. Und das musste ich oft tun ... sehr oft. Im Übrigen habe ich mir angewöhnt bei den kleinen ESPs immer ein Kabel mit Buchse an den GPIO0 zu löten und den lasse ich auch dran wenn das Programmieren beendet ist. Nichts ist nerviger als dieses Käbelchen wieder neu an dem winzigen Lötpunkt zu befestigen.
+
+(Für diejenigen die sich da nicht auskennen: man muss den GND beim ESP 2x ausführen. Einmal der normale GND, der in diesem Fall am Pin 2 hängt und dann noch einmal auf dem GPIO0. Beim Flashen muss der GPIO0 auf GND gelegt sein, zum Starten muss er weg.)
+
+Ausserdem mag dem aufmerksame Betrachter meine Steckergarage aufgefallen sein. Der kleine liegende Steckplatz links neben dem Board dient einfach nur der Lagerung des Kabels und Steckers. Damit das nicht so in der Gegend herumfliegt. 
+
+Die rote Platine unter dem Stromstecker ist ein Logic-Level-Converter. Auch dazu später mehr.
+
+Ganz unten sieht man die Verdrahtung der LEDs auf der Vorderseite der Platine.
+
+![Mittel (Platine-vorne)](https://github.com/user-attachments/assets/3b70c747-2c36-46cd-893e-b67b628ea2b1)
+
+Jetzt werden mich die ganz spitzfindigen wieder mit Hohn und Spott überziehen, weil das so schrecklich aussieht. Aber es funktioniert und muss keinen Schönheitspreis gewinnen
