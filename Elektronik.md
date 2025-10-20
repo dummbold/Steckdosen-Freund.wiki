@@ -40,13 +40,17 @@ Das wirklich Interessante sind hier die LEDs.
 
 Der kleine ESP hat nur fünf freie GPIOs und einen analogen Eingang. Auf der hier zu sehenden Oberseite befinden sich nur zwei GPIOs. Wie kann man damit drei LEDs steuern? Hier kommen die WS2812D (Original) oder APA-106 (Nachbau) ins Spiel.
 
+
 ![Mittel ( led)](https://github.com/user-attachments/assets/4cbe4a66-7954-4131-a50a-bfdc9c017ac4)
+
 
 Ihre Funktion einfach erklärt:
 
 Zunächst benötigen Sie eine Stromversorgung von 5V (die mittleren Beinchen - ACHTUNG: das lange Beinchen ist GND!). Die äusseren Beinchen sind DATA-IN und DATA-OUT. Die erste LED wird mit DATA-IN an eine GPIO angeschlossen. DATA-OUT wird dann an DATA-IN von LED 2 angeschlossen und so fort (siehe das gelbe Kabel im Bild). So kann man theoretisch unbegrenzt viele LEDs miteinander verbinden. In der Programmierung gibt man an wieviele LEDs in einer Kette hängen. Das Programm schickt dann eine entsprechende Menge an "Datenpaketen" los. Davon nimmt sich LED 1 das erste Paket und führt es aus. Die anderen schickt sie weiter. Nun ist das Datenpaket 2 das erste Paket in der Reihe - die LED 2 nimmt sich dieses Paket, führt die Anweisungen aus und schickt die anderen weiter usw. usw.
 
+
 ![APA-106](https://github.com/user-attachments/assets/6dcaff90-7d59-42aa-b9d3-a8ad8793ffc3)
+
 
 Diese LEDs werden oft in LED-Bändern eingesetzt, man kann sie aber auch als einzelne LEDs für SMD als auch für THD erwerben. Ganz billig sind sie allerdings nicht. Bei AliExpress bezahlt man schon so 50cent pro Stück.
 
