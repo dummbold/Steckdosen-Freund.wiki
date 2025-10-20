@@ -58,4 +58,17 @@ Hier kommt ein schönes Bauteil ins Spiel, dass in keiner IoT-Werkstatt fehlen d
 
 # Der Logic-Level-Converter
 
+Diese kleine Bauteil ist von seiner Funktion in etwa mit einem Optokoppler zu vergleichen. Wird auf der einen Seite geschaltet bekommt die andere Seite das mit und schaltet auch. Allerdings passiert das beim LLC kapazitativ. Dazu am Besten einen Blick auf einen handelsüblichen LLC:
+
+<img width="633" height="361" alt="llc" src="https://github.com/user-attachments/assets/315e8598-c364-4f35-b248-6eaa54e75073" />
+
+Das Board ist in drei untereinanderliegende Segmente und zwei Seiten unterteilt. Die linke Seite ist LV = Low Voltage. Hier liegen die 3,3V an. Die rechte Seite ist HV = High Voltage, hier liegen die 5V an.
+
+Das mittlere Segment ist die Stromversorgung. Jede Seite bekommt ihre eigene Stromversorgung - links 3,3V, rechts 5V.
+
+Im oberen und im unteren Segment können zwei Geräte bidirektional angeschlossen werden - die Pfeile zeigen das deutlich (hoffentlich). Die beiden obersten Pins heißen TXI (TX-IN) und TXO (TX-OUT). Wird TXI (3,3V) auf LOW gezogen, dann passiert das auch bei TXO (5V). Die beiden Pins darunter (RX) sind anders herum. Hier ist I auf der 5V Seite. Wird also RXI (5V) auf LOW gezogen, dann passiert das auch bei RXO (3,3V).
+
+Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Es ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Ports - die LEDs senden ja nichts zurück ...). Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-In der ersten LED an TXO. Strom dran - und das war's.
+
+Es kann so einfach sein.
 
