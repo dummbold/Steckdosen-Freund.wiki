@@ -68,6 +68,14 @@ Man kann - das ist offensichtlich - jede einzelne Steckdose mit einem Schalter e
 
 Und dann habe ich noch aus einem alten iPhone ein cooles Display gemacht, dass man überall hinstellen oder hängen kann und auf dem man die realen Werte sieht. Aber dazu später mehr. Es soll ja spannend bleiben.
 
+Insgesamt beschäftigt sich diese Dokumentation mit folgenden Komponenten:
+
+- Shelly PM Mini Gen3
+- Buck Spannungswandler
+- ESP-02S
+- Logic-Level-Converter
+- LEDs WD2812 bzw. APA-106
+
 # Warum sollte man das **NICHT** nachbauen?
 
 Das System arbeitet mit Netzstrom von 230V. **Ein Fehler kann tödliche Folgen haben oder das Haus in Schutt und Asche legen**. Deshalb dürfen nur Fachleute mit entsprechender Qualifikation solche Arbeiten ausführen. Ich bin kein qualifizierter Fachmann, aber ich habe einige Erfahrung in diesem Bereich und ich habe im Bekanntenkreis einen Elektriker, der das Projekt begleitet und geprüft hat. 
