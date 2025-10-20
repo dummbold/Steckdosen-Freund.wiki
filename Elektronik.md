@@ -70,5 +70,6 @@ Im oberen und im unteren Segment können zwei Geräte bidirektional angeschlosse
 
 Über dieses kleine Board können also zwei Geräte oder Module miteinander reden, die mit unterschiedlichen Spannungen arbeiten. Es ist ein Universalübersetzer. Für die Ansteuerung der LEDs brauchen wir aber nur einen der vier Ports - die LEDs senden ja nichts zurück ...). Also wird auf der LV-Seite der GPIO des ESP an TXI angeschlossen und auf der HV-Seite der DATA-IN der ersten LED an TXO. Strom dran - und das war's.
 
-Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir den 5V-Stromkreis quasi kostenfrei dazubekommen. Es kann so einfach sein - wenn man weiß wie es geht ...
+Und da wir ja ein Netzteil mit einer Ausgangsspannung von 5V benutzen haben wir den 5V-Stromkreis quasi kostenfrei dazubekommen. Es kann so einfach sein - wenn man weiß wie es geht. Aber jetzt zum Wichtigsten Bauteil:
 
+# Der ESP-02S
