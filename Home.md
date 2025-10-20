@@ -8,7 +8,7 @@
 This documentation was originally written in simplified German using precise terminology and a neutral, structured style.
 If you like to read this Wiki in English or any other language, please consider using your browser’s translation feature.
 
-Translations **from german** produces far better results than automatic translations **from english into german** or other european languages due to the specifications of the languages.
+Translations **from German** produces far better results than automatic translations **from English into German** or other european languages due to the specifications of the languages.
 
 If you encounter issues with the translation or have suggestions for improvement, please share your experience in the discussions board. Your feedback is appreciated!
 
