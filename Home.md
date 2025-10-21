@@ -79,7 +79,7 @@ Insgesamt beschäftigt sich diese Dokumentation mit folgenden Komponenten:
 > - ESP-02S
 > - Logic-Level-Converter LLC-35
 > - LEDs WS2812D bzw. APA-106
-> - iPhone 4
+> - iPhone 4 als Display
 
 # Warum sollte man das **NICHT** nachbauen?
 
