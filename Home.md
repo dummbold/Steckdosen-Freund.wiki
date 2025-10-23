@@ -40,7 +40,7 @@ Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua espe
 
 # Was ist der **Steckdosen•Freund**?
 
-Ich brauche im Aussenbereich meines Hauses ein paar Steckdosen. Das ist ja nun nichts wirklich spektakuläres. Kabel legen - Dose dran - fertig. Aber manchmal ist es nicht so einfach ...
+Ich brauche im Aussenbereich meines Hauses ein paar Steckdosen. Das ist ja nun nichts wirklich spektakuläres. Kabel legen - Steckdose dran - fertig. Aber manchmal ist es nicht so einfach ...
 
 Wenn es mehrere Tage stark regnet kann es passieren dass der Grundwasserspiegel ansteigt oder auch das Wasser im oberen Erdboden so drückt dass wir Wasser im Keller haben. Um das zu vermeiden haben wir eine Ringdrainage um das Haus gelegt mit einem Schacht. In diesem Schacht befindet sich eine automatische Pumpe. Steigt das Wasser zu hoch springt die Pumpe an und pumpt das Wasser weg - Gefahr gebannt.
 
