@@ -68,7 +68,7 @@ sowie einem Innengehäuse mit der Schaltung und der Elektronik.
 
 ![Innendose-1](https://github.com/user-attachments/assets/f7c0f6a1-c977-4f29-9ed8-d9daa44de11a)
 
-Man kann - das ist offensichtlich - jede einzelne Steckdose mit einem Schalter ein- und ausschalten. Die LEDs zeigen dabei in Animationen an wieviel Leistung gerade über die Dose fließt.
+Man kann - das ist offensichtlich - jede einzelne Steckdose mit einem Schalter ein- und ausschalten. Die LEDs zeigen dabei in Animationen an wieviel Leistung gerade über die Steckdose fließt.
 
 Und dann habe ich noch aus einem alten iPhone ein cooles Display gemacht, dass man überall hinstellen oder hängen kann und auf dem man die realen Werte sieht. Aber dazu später mehr. Es soll ja spannend bleiben.
 
