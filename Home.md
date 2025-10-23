@@ -50,7 +50,7 @@ Ich kaufte eine neue Pumpe und legte das Kabel als Übergangslösung durch die D
 
 ![Klein (Mittel (Objekt))](https://github.com/user-attachments/assets/b277c81c-4e0e-4732-9336-fef7cba4c4ba)
 
-Die "smart Plug" meldet über Homeassistant wenn die Pumpe anspringt. Zusätzlich erstellte ich mit JavaScript ein Programm, dass ihr einen dritten Zustand beibringt: neben AN und AUS gibt es jetzt auch STANDBY. Dieser Zustand tritt ein, wenn ein Verbraucher unter 5 Watt Strom verbraucht. Und genau das ist bei meiner Pumpe der Fall wenn sie nicht pumpt. Ich sehe also genau am LED-Kranz der "smart Plug" in welchem Zustand die Pumpe ist.
+Die "smart Plug" meldet über Homeassistant wenn die Pumpe anspringt. Zusätzlich erstellte ich mit JavaScript ein Programm, dass der Steckdose einen dritten Zustand beibringt: neben AN und AUS gibt es jetzt auch STANDBY. Dieser Zustand tritt ein, wenn ein Verbraucher unter 5 Watt Strom verbraucht. Und genau das ist bei meiner Pumpe der Fall wenn sie nicht pumpt. Ich sehe also genau am LED-Kranz der "smart Plug" in welchem Zustand die Pumpe ist.
 
 Und nicht nur das: das Programm kann auch für jeden Zustand ganze Lichtanimationen spielen. Man kann es auf der Seite der [Shelly Community](https://community.shelly.cloud/topic/2026-shelly-plus-plug-s-power-controlled-led-light-ring-1st-chatgpt-experience/) lesen und herunterladen.
 
