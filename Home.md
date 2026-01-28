@@ -13,8 +13,6 @@
 >
 ---
 
-***
-
 # Was ist der **Steckdosen•Freund**?
 
 Ich brauche im Aussenbereich meines Hauses ein paar Steckdosen. Das ist ja nun nichts wirklich spektakuläres. Kabel legen - Steckdose dran - fertig. Aber manchmal ist es nicht so einfach ...
